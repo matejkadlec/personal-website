@@ -618,6 +618,178 @@
             </div>
           </div>
         </article>
+        <article class="project-featured" id="ping-monitor">
+          <div class="project-gallery" data-gallery>
+            <button
+              type="button"
+              class="project-shot"
+              data-index="0"
+              data-label="Zvětšit screenshot"
+              aria-label="Zvětšit screenshot: Živý graf odezvy a&nbsp;výpis pingů"
+            >
+              <img
+                src="assets/img/projects/ping-monitor-healthy.jpg"
+                width="1600"
+                height="860"
+                alt="Ping Monitor – Živý graf odezvy a&nbsp;výpis pingů"
+                loading="lazy"
+              />
+            </button>
+            <ul class="project-thumbs" aria-label="Screenshoty">
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="true"
+                  aria-label="Zobrazit screenshot: Živý graf odezvy a&nbsp;výpis pingů"
+                  data-full="assets/img/projects/ping-monitor-healthy.jpg"
+                  data-caption="Živý graf odezvy a&nbsp;výpis pingů"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-healthy.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Zobrazit screenshot: Výpadek připojení se ztracenými pingy"
+                  data-full="assets/img/projects/ping-monitor-outage.jpg"
+                  data-caption="Výpadek připojení se ztracenými pingy"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-outage.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Zobrazit screenshot: Záznam výkyvů a&nbsp;ztracených pingů"
+                  data-full="assets/img/projects/ping-monitor-logs.jpg"
+                  data-caption="Záznam výkyvů a&nbsp;ztracených pingů"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-logs.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Zobrazit screenshot: Nastavení: servery, limity a&nbsp;interval"
+                  data-full="assets/img/projects/ping-monitor-config.jpg"
+                  data-caption="Nastavení: servery, limity a&nbsp;interval"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-config.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Zobrazit screenshot: Pozastavené pingování"
+                  data-full="assets/img/projects/ping-monitor-paused.jpg"
+                  data-caption="Pozastavené pingování"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-paused.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="row project-body">
+            <div class="col-lg-7">
+              <div class="project-head">
+                <h3 class="poppins-font text-uppercase">Ping Monitor</h3>
+                <span class="project-status status-active open-sans-font"
+                  >Aktivní</span
+                >
+              </div>
+              <p class="project-desc open-sans-font">
+                Desktopová aplikace pro Windows, která běží v&nbsp;systémové
+                liště a&nbsp;hlídá připojení k&nbsp;internetu. Pinguje několik
+                serverů najednou, pro každý kreslí živý graf odezvy a&nbsp;dá
+                vědět, jakmile začne připojení zlobit.
+              </p>
+              <ul class="project-highlights open-sans-font">
+                <li>
+                  Záložka pro každý server s&nbsp;grafem odezvy, barevným
+                  výpisem pingů a&nbsp;statistikami včetně jitteru a&nbsp;ztráty
+                  paketů
+                </li>
+                <li>
+                  Ikona v&nbsp;liště, jejíž barva ukazuje stav připojení,
+                  a&nbsp;upozornění ve Windows, když připojení začne selhávat
+                </li>
+                <li>
+                  Stav připojení se vyhodnocuje za poslední 3&nbsp;minuty, takže
+                  ho jeden ztracený ping nebo výkyv nikdy nezmění
+                </li>
+                <li>
+                  Nativní ICMP pingy přes Windows API na všechny servery
+                  paralelně, bez oken konzole a&nbsp;bez práv správce
+                </li>
+                <li>
+                  Záznam výkyvů napříč relacemi, nastavení přímo v&nbsp;aplikaci
+                  a&nbsp;jeden soubor .exe, který GitHub Actions sestaví
+                  a&nbsp;zkušebně spustí
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-5">
+              <h4 class="project-label poppins-font text-uppercase">
+                Technologie
+              </h4>
+              <ul class="project-tags open-sans-font">
+                <li>Python</li>
+                <li>PySide6</li>
+                <li>Windows API</li>
+                <li>PyInstaller</li>
+                <li>GitHub Actions</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="project-link"
+                  href="https://github.com/matejkadlec/ping-monitor"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fa fa-github" aria-hidden="true"></i>GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+        </article>
         <article class="project-featured" id="status-effects">
           <div class="project-gallery" data-gallery>
             <button
@@ -862,30 +1034,6 @@
                   target="_blank"
                   rel="noopener"
                   ><i class="fa fa-cube" aria-hidden="true"></i>npm</a
-                >
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 d-flex">
-            <article class="project-card">
-              <i class="fa fa-signal project-card-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Ping Monitor</h3>
-              <p class="open-sans-font">
-                Aplikace pro Windows v&nbsp;systémové liště, která pinguje
-                několik serverů naráz, barví ikonu podle kvality připojení
-                a&nbsp;zaznamenává výkyvy pingu.
-              </p>
-              <ul class="project-tags open-sans-font">
-                <li>Python</li>
-                <li>ttkbootstrap</li>
-              </ul>
-              <div class="project-links">
-                <a
-                  class="project-link"
-                  href="https://github.com/matejkadlec/ping-monitor"
-                  target="_blank"
-                  rel="noopener"
-                  ><i class="fa fa-github" aria-hidden="true"></i>GitHub</a
                 >
               </div>
             </article>

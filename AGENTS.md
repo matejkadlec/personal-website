@@ -80,11 +80,15 @@ assets/fonts/           Font Awesome 4.7 webfonts
   the lightbox (`dialog#lightbox`, arrow keys step through, Esc closes); each
   `.project-thumb` carries the full image in `data-full` and its caption in
   `data-caption`, and the selected one has `aria-pressed="true"`.
-- Screenshots are JPEGs in `assets/img/projects/`: web app screenshots are
+- Screenshots are JPEGs in `assets/img/projects/`, each with a 400x178
+  thumbnail in `thumbs/` under the same name. Web app screenshots are
   1600x711 (the gallery frame is 1600 / 711, browser chrome and scrollbars
-  cropped off), each with a 400x178 thumbnail in `thumbs/` under the same
-  name. Smaller in-game screenshots keep their own size; the frame shows them
-  centred (`object-fit: scale-down`).
+  cropped off). Desktop app screenshots are window captures scaled to 1600 px
+  wide in the window's aspect ratio (Ping Monitor: 1600x860), saved with 4:4:4
+  chroma so small coloured text stays sharp; their thumbnails are cropped from
+  the window below the title bar. Screenshots of another shape or size (e.g.
+  in-game ones) are shown centred in the frame (`object-fit: scale-down`):
+  taller ones at the frame height, smaller ones at their own size.
 - Smaller projects are `article.project-card`s (icon, text, tags, links)
   without screenshots, two per row from 768px.
 - A project with a private repository links to its live site and shows the

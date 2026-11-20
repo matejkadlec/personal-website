@@ -613,6 +613,176 @@
             </div>
           </div>
         </article>
+        <article class="project-featured" id="ping-monitor">
+          <div class="project-gallery" data-gallery>
+            <button
+              type="button"
+              class="project-shot"
+              data-index="0"
+              data-label="Enlarge screenshot"
+              aria-label="Enlarge screenshot: Live latency chart and ping stream"
+            >
+              <img
+                src="assets/img/projects/ping-monitor-healthy.jpg"
+                width="1600"
+                height="860"
+                alt="Ping Monitor – Live latency chart and ping stream"
+                loading="lazy"
+              />
+            </button>
+            <ul class="project-thumbs" aria-label="Screenshots">
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="true"
+                  aria-label="Show screenshot: Live latency chart and ping stream"
+                  data-full="assets/img/projects/ping-monitor-healthy.jpg"
+                  data-caption="Live latency chart and ping stream"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-healthy.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Show screenshot: A connection outage with lost pings"
+                  data-full="assets/img/projects/ping-monitor-outage.jpg"
+                  data-caption="A connection outage with lost pings"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-outage.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Show screenshot: Log of ping spikes and lost pings"
+                  data-full="assets/img/projects/ping-monitor-logs.jpg"
+                  data-caption="Log of ping spikes and lost pings"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-logs.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Show screenshot: Settings: servers, thresholds and interval"
+                  data-full="assets/img/projects/ping-monitor-config.jpg"
+                  data-caption="Settings: servers, thresholds and interval"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-config.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="project-thumb"
+                  aria-pressed="false"
+                  aria-label="Show screenshot: Pinging paused"
+                  data-full="assets/img/projects/ping-monitor-paused.jpg"
+                  data-caption="Pinging paused"
+                >
+                  <img
+                    src="assets/img/projects/thumbs/ping-monitor-paused.jpg"
+                    width="400"
+                    height="178"
+                    alt=""
+                    loading="lazy"
+                  />
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="row project-body">
+            <div class="col-lg-7">
+              <div class="project-head">
+                <h3 class="poppins-font text-uppercase">Ping Monitor</h3>
+                <span class="project-status status-active open-sans-font"
+                  >Active</span
+                >
+              </div>
+              <p class="project-desc open-sans-font">
+                A Windows desktop app that sits in the system tray and keeps an
+                eye on your connection. It pings several servers at once, draws
+                a live latency chart for each of them and tells you the moment
+                your internet starts acting up.
+              </p>
+              <ul class="project-highlights open-sans-font">
+                <li>
+                  A tab for each server with a latency chart, a colour-coded
+                  ping stream and statistics including jitter and packet loss
+                </li>
+                <li>
+                  A tray icon coloured by connection health, and Windows
+                  notifications when the connection starts failing
+                </li>
+                <li>
+                  Connection health judged over the last 3&nbsp;minutes, so a
+                  single lost ping or spike never changes it
+                </li>
+                <li>
+                  Native Windows ICMP pings to all servers in parallel, with no
+                  console windows or admin rights
+                </li>
+                <li>
+                  A spike log across sessions, in-app settings and a single-file
+                  .exe built and smoke-tested on GitHub Actions
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-5">
+              <h4 class="project-label poppins-font text-uppercase">
+                Tech stack
+              </h4>
+              <ul class="project-tags open-sans-font">
+                <li>Python</li>
+                <li>PySide6</li>
+                <li>Windows API</li>
+                <li>PyInstaller</li>
+                <li>GitHub Actions</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  class="project-link"
+                  href="https://github.com/matejkadlec/ping-monitor"
+                  target="_blank"
+                  rel="noopener"
+                  ><i class="fa fa-github" aria-hidden="true"></i>GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+        </article>
         <article class="project-featured" id="status-effects">
           <div class="project-gallery" data-gallery>
             <button
@@ -855,29 +1025,6 @@
                   target="_blank"
                   rel="noopener"
                   ><i class="fa fa-cube" aria-hidden="true"></i>npm</a
-                >
-              </div>
-            </article>
-          </div>
-          <div class="col-md-6 d-flex">
-            <article class="project-card">
-              <i class="fa fa-signal project-card-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Ping Monitor</h3>
-              <p class="open-sans-font">
-                A Windows tray app that pings several servers at once, colours
-                its tray icon by connection quality and logs ping spikes.
-              </p>
-              <ul class="project-tags open-sans-font">
-                <li>Python</li>
-                <li>ttkbootstrap</li>
-              </ul>
-              <div class="project-links">
-                <a
-                  class="project-link"
-                  href="https://github.com/matejkadlec/ping-monitor"
-                  target="_blank"
-                  rel="noopener"
-                  ><i class="fa fa-github" aria-hidden="true"></i>GitHub</a
                 >
               </div>
             </article>
