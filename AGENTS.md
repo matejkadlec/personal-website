@@ -84,11 +84,13 @@ assets/fonts/           Font Awesome 4.7 webfonts
   thumbnail in `thumbs/` under the same name. Web app screenshots are
   1600x711 (the gallery frame is 1600 / 711, browser chrome and scrollbars
   cropped off). Desktop app screenshots are window captures scaled to 1600 px
-  wide in the window's aspect ratio (Ping Monitor: 1600x860), saved with 4:4:4
-  chroma so small coloured text stays sharp; their thumbnails are cropped from
-  the window below the title bar. Screenshots of another shape or size (e.g.
-  in-game ones) are shown centred in the frame (`object-fit: scale-down`):
-  taller ones at the frame height, smaller ones at their own size.
+  wide in the window's aspect ratio (Ping Monitor: 1600x860); in-game
+  screenshots are the add-on window cut from the full-screen capture at its
+  native size (Forever AddOns: 965x637). Both are saved with 4:4:4 chroma so
+  small coloured text stays sharp, and their thumbnails are cropped from the
+  window below the title bar. Screenshots of another shape or size than the
+  frame are shown centred in it (`object-fit: scale-down`): taller ones at the
+  frame height, smaller ones at their own size.
 - Smaller projects are `article.project-card`s (icon, text, tags, links)
   without screenshots, two per row from 768px.
 - A project with a private repository links to its live site and shows the
