@@ -86,7 +86,8 @@ assets/fonts/           Font Awesome 4.7 webfonts
   cropped off). Desktop app screenshots are window captures scaled to 1600 px
   wide in the window's aspect ratio (Ping Monitor: 1600x860); in-game
   screenshots are the add-on window cut from the full-screen capture at its
-  native size (Forever AddOns: 965x637). Both are saved with 4:4:4 chroma so
+  native size (Forever AddOns: 965x637 for Forever Marketplace, the other add-ons
+  at their own window size, such as 1076x602 or 654x586). Both are saved with 4:4:4 chroma so
   small coloured text stays sharp, and their thumbnails are cropped from the
   window below the title bar. Screenshots of another shape or size than the
   frame are shown centred in it (`object-fit: scale-down`): taller ones at the
