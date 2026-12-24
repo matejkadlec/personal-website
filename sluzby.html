@@ -2,12 +2,12 @@
 <html lang="cs" style="background-color: #111">
   <head>
     <meta charset="utf-8" />
-    <title>Test webů a aplikací očima uživatele | Matěj Kadlec</title>
+    <title>Testování a tvorba webů a aplikací | Matěj Kadlec</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta
       name="description"
-      content="Projdu vaši aplikaci jako nový uživatel a do pěti pracovních dnů pošlu report s chybami a návrhy. Pevná cena, vše písemně."
+      content="Testuju, opravuju a stavím weby a webové aplikace. Jasné ceny, report do pěti pracovních dnů a všechno vyřešíme písemně."
     />
     <meta name="author" content="Matěj Kadlec" />
     <link rel="canonical" href="https://matejkadlec.cz/sluzby" />
@@ -22,7 +22,7 @@
       hreflang="x-default"
       href="https://matejkadlec.cz/services"
     />
-    <script src="assets/js/lang.js?v=20261224"></script>
+    <script src="assets/js/lang.js?v=20261224b"></script>
 
     <!-- Social previews (Open Graph, X) -->
     <meta property="og:type" content="website" />
@@ -32,11 +32,11 @@
     <meta property="og:url" content="https://matejkadlec.cz/sluzby" />
     <meta
       property="og:title"
-      content="Test webů a aplikací očima uživatele | Matěj Kadlec"
+      content="Testování a tvorba webů a aplikací | Matěj Kadlec"
     />
     <meta
       property="og:description"
-      content="Projdu vaši aplikaci jako nový uživatel a do pěti pracovních dnů pošlu report s chybami a návrhy. Pevná cena, vše písemně."
+      content="Testuju, opravuju a stavím weby a webové aplikace. Jasné ceny, report do pěti pracovních dnů a všechno vyřešíme písemně."
     />
     <meta
       property="og:image"
@@ -90,11 +90,11 @@
     />
 
     <!-- Template CSS Files -->
-    <link href="assets/css/bootstrap.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/preloader.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/font-awesome.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/revealator.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/style.css?v=20261224" rel="stylesheet" />
+    <link href="assets/css/bootstrap.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/preloader.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/revealator.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/style.css?v=20261224b" rel="stylesheet" />
 
     <script type="application/ld+json">
       {
@@ -104,8 +104,8 @@
             "@type": "WebPage",
             "@id": "https://matejkadlec.cz/sluzby#page",
             "url": "https://matejkadlec.cz/sluzby",
-            "name": "Test webů a aplikací očima uživatele | Matěj Kadlec",
-            "description": "Projdu vaši aplikaci jako nový uživatel a do pěti pracovních dnů pošlu report s chybami a návrhy. Pevná cena, vše písemně.",
+            "name": "Testování a tvorba webů a aplikací | Matěj Kadlec",
+            "description": "Testuju, opravuju a stavím weby a webové aplikace. Jasné ceny, report do pěti pracovních dnů a všechno vyřešíme písemně.",
             "inLanguage": "cs",
             "isPartOf": {
               "@id": "https://matejkadlec.cz/#website"
@@ -124,7 +124,13 @@
                 "@id": "https://matejkadlec.cz/sluzby#monthly-testing"
               },
               {
+                "@id": "https://matejkadlec.cz/sluzby#feature-design"
+              },
+              {
                 "@id": "https://matejkadlec.cz/sluzby#website"
+              },
+              {
+                "@id": "https://matejkadlec.cz/sluzby#web-app"
               }
             ],
             "breadcrumb": {
@@ -202,30 +208,33 @@
           {
             "@type": "Service",
             "@id": "https://matejkadlec.cz/sluzby#app-test",
-            "name": "Test aplikace",
-            "description": "Projdu vaši aplikaci jako nový uživatel a do pěti pracovních dnů pošlu report s chybami a návrhy. Pevná cena, vše písemně.",
+            "name": "Test webu nebo aplikace",
+            "description": "Projdu váš web nebo aplikaci očima nového návštěvníka a pošlu srozumitelný report s chybami i návrhy.",
             "url": "https://matejkadlec.cz/sluzby#app-test",
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
             },
             "offers": {
               "@type": "Offer",
-              "price": "6900",
-              "priceCurrency": "CZK"
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "minPrice": "4990",
+                "priceCurrency": "CZK"
+              }
             }
           },
           {
             "@type": "Service",
             "@id": "https://matejkadlec.cz/sluzby#fixes",
-            "name": "Oprava nalezených chyb",
-            "description": "Vyberete si, co chcete spravit, a částku budete znát dřív, než začnu. Report ale můžete klidně předat vlastnímu vývojáři.",
+            "name": "Oprava chyb",
+            "description": "Není povinná. Vyberete si, co chcete spravit, a částku budete znát dřív, než začnu. Report můžete klidně předat i vlastnímu vývojáři.",
             "url": "https://matejkadlec.cz/sluzby#fixes",
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
             },
             "offers": {
               "@type": "Offer",
-              "description": "Pevná cena podle reportu"
+              "description": "Cena podle reportu"
             }
           },
           {
@@ -237,14 +246,55 @@
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
             },
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "10 hodin měsíčně",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "4990",
+                  "priceCurrency": "CZK",
+                  "unitCode": "MON"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "20 hodin měsíčně",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "9990",
+                  "priceCurrency": "CZK",
+                  "unitCode": "MON"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "40 hodin měsíčně",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "19990",
+                  "priceCurrency": "CZK",
+                  "unitCode": "MON"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://matejkadlec.cz/sluzby#feature-design",
+            "name": "Návrh nových funkcí",
+            "description": "Navrhnu, co přidat nebo vylepšit, aby se s vaším webem nebo aplikací lidem líp pracovalo. U každé funkce dostanete popis krok za krokem, jednoduchý náčrt obrazovek a cenu za postavení. Když si ji u mě necháte postavit, cenu návrhu odečtu.",
+            "url": "https://matejkadlec.cz/sluzby#feature-design",
+            "provider": {
+              "@id": "https://matejkadlec.cz/#person"
+            },
             "offers": {
               "@type": "Offer",
-              "description": "až 10 hodin práce",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
-                "price": "8000",
+                "minPrice": "2490",
                 "priceCurrency": "CZK",
-                "unitCode": "MON"
+                "unitText": "funkce"
               }
             }
           },
@@ -252,7 +302,7 @@
             "@type": "Service",
             "@id": "https://matejkadlec.cz/sluzby#website",
             "name": "Web na míru",
-            "description": "Postavím rychlý a přehledný web, který se dobře používá i na telefonu. V péči jsou zálohy, dohled a hodina drobných úprav každý měsíc.",
+            "description": "Postavím rychlý a přehledný web, který se dobře používá i na telefonu. Texty a fotky dodáte vy. V péči jsou zálohy, dohled a hodina drobných úprav každý měsíc.",
             "url": "https://matejkadlec.cz/sluzby#website",
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
@@ -260,25 +310,51 @@
             "offers": [
               {
                 "@type": "Offer",
-                "name": "Web na míru",
+                "name": "Jedna stránka",
                 "priceSpecification": {
                   "@type": "PriceSpecification",
-                  "minPrice": "19900",
+                  "minPrice": "4990",
                   "priceCurrency": "CZK"
                 }
               },
               {
                 "@type": "Offer",
-                "name": "Péče",
-                "description": "V péči jsou zálohy, dohled a hodina drobných úprav každý měsíc.",
+                "name": "Do 5 stránek",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "minPrice": "9990",
+                  "priceCurrency": "CZK"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Péče, nepovinná",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
-                  "minPrice": "900",
+                  "minPrice": "990",
                   "priceCurrency": "CZK",
                   "unitCode": "MON"
                 }
               }
             ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://matejkadlec.cz/sluzby#web-app",
+            "name": "Webová aplikace",
+            "description": "Třeba malý interní nástroj s přihlášením, databází a několika obrazovkami. Přesnou cenu potvrdím podle zadání.",
+            "url": "https://matejkadlec.cz/sluzby#web-app",
+            "provider": {
+              "@id": "https://matejkadlec.cz/#person"
+            },
+            "offers": {
+              "@type": "Offer",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "minPrice": "24990",
+                "priceCurrency": "CZK"
+              }
+            }
           }
         ]
       }
@@ -388,18 +464,18 @@
         <h2
           class="text-uppercase pb-4 mb-0 text-left text-sm-center custom-title ft-wt-600"
         >
-          Otestuju vaši aplikaci dřív, než to udělají zákazníci
+          Testuju a&nbsp;stavím weby a&nbsp;aplikace
         </h2>
         <p class="service-lead open-sans-font text-left text-sm-center">
-          Projdu ji jako člověk, který ji vidí poprvé. Dostanete srozumitelný
-          report s&nbsp;chybami, s&nbsp;místy, kde se návštěvník ztratí,
-          a&nbsp;s&nbsp;nápady, co mu na webu chybí. Všechno vyřešíme písemně,
-          takže žádná schůzka není potřeba.
+          Projdu váš web nebo aplikaci očima nového návštěvníka a&nbsp;pošlu
+          srozumitelný report s&nbsp;chybami i&nbsp;návrhy. A&nbsp;pokud zatím
+          nic takového nemáte, postavím vám to na míru. Všechno vyřešíme
+          písemně, takže žádná schůzka není potřeba.
         </p>
         <div class="service-contact">
           <a
             class="button"
-            href="mailto:info@matejkadlec.cz?subject=Test%20aplikace&amp;body=Odkaz%20na%20aplikaci%3A%0D%0AKomu%20slou%C5%BE%C3%AD%3A"
+            href="mailto:info@matejkadlec.cz?subject=Web%20nebo%20aplikace&amp;body=Co%20pot%C5%99ebuju%3A%0D%0AOdkaz%2C%20pokud%20u%C5%BE%20existuje%3A"
           >
             <span class="button-text">Napsat mi</span>
             <span
@@ -412,17 +488,23 @@
         </div>
         <!-- Lead Ends -->
         <!-- Offers Start -->
-        <article class="service-featured" id="app-test">
-          <div class="row align-items-center">
-            <div class="col-lg-5">
-              <i class="fa fa-search service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Test aplikace</h3>
+        <article class="service-featured">
+          <p class="service-label open-sans-font">Už máte web nebo aplikaci</p>
+          <div class="service-flow">
+            <div class="service-part" id="app-test">
+              <div class="service-title">
+                <span class="service-number">1</span>
+                <h3 class="poppins-font text-uppercase">
+                  Test webu nebo aplikace
+                </h3>
+              </div>
               <p class="service-price">
-                <strong>6&nbsp;900&nbsp;Kč</strong>,
-                <span>prvních pět zákazníků za 3&nbsp;500&nbsp;Kč</span>
+                <strong>Od 4&nbsp;990&nbsp;Kč</strong>
+                <span
+                  >Prvních pět zákazníků 2&nbsp;490&nbsp;Kč výměnou za upřímnou
+                  veřejnou recenzi</span
+                >
               </p>
-            </div>
-            <div class="col-lg-7">
               <ul class="service-points open-sans-font">
                 <li>
                   Projdu hlavní cesty na počítači i&nbsp;v&nbsp;rozměru
@@ -430,13 +512,10 @@
                 </li>
                 <li>
                   Každou chybu popíšu tak, aby ji šlo zopakovat, a&nbsp;přidám
-                  snímek obrazovky.
+                  snímek obrazovky, závažnost i&nbsp;návrh opravy.
                 </li>
                 <li>
-                  U&nbsp;všeho najdete závažnost a&nbsp;návrh, jak to opravit.
-                </li>
-                <li>
-                  Zvlášť sepíšu funkce, které by nový uživatel hledal
+                  Krátce sepíšu i&nbsp;funkce, které by nový uživatel hledal
                   a&nbsp;nenašel.
                 </li>
                 <li>
@@ -444,53 +523,124 @@
                   a&nbsp;opravené chyby jednou zkontroluju zdarma, když se
                   ozvete do 30&nbsp;dnů od reportu.
                 </li>
+                <li>Cenu potvrdím předem a&nbsp;potom už se nemění.</li>
               </ul>
+            </div>
+            <span class="service-arrow" aria-hidden="true"></span>
+            <div class="service-part" id="fixes">
+              <div class="service-title">
+                <span class="service-number">2</span>
+                <h3 class="poppins-font text-uppercase">Oprava chyb</h3>
+              </div>
+              <p class="service-price">
+                <strong>Cena podle reportu</strong>
+              </p>
+              <p class="service-text open-sans-font">
+                Není povinná. Vyberete si, co chcete spravit, a&nbsp;částku
+                budete znát dřív, než začnu. Report můžete klidně předat
+                i&nbsp;vlastnímu vývojáři.
+              </p>
             </div>
           </div>
         </article>
         <div class="row service-cards">
-          <div class="col-lg-4 d-flex">
-            <article class="service-card" id="fixes">
-              <i class="fa fa-wrench service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">
-                Oprava nalezených chyb
-              </h3>
-              <p class="service-price">
-                <strong>Pevná cena</strong> <span>podle reportu</span>
-              </p>
-              <p class="open-sans-font">
-                Vyberete si, co chcete spravit, a&nbsp;částku budete znát dřív,
-                než začnu. Report ale můžete klidně předat vlastnímu vývojáři.
-              </p>
-            </article>
-          </div>
-          <div class="col-lg-4 d-flex">
+          <div class="col-md-6 d-flex">
             <article class="service-card" id="monthly-testing">
-              <i class="fa fa-refresh service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Pravidelné testování</h3>
-              <p class="service-price">
-                <strong>8&nbsp;000&nbsp;Kč měsíčně</strong>,
-                <span>až 10&nbsp;hodin práce</span>
+              <p class="service-label open-sans-font">
+                Často vydáváte nové verze
               </p>
-              <p class="open-sans-font">
+              <div class="service-title">
+                <i class="fa fa-refresh service-icon" aria-hidden="true"></i>
+                <h3 class="poppins-font text-uppercase">
+                  Pravidelné testování
+                </h3>
+              </div>
+              <dl class="service-options open-sans-font">
+                <div>
+                  <dt>10&nbsp;hodin měsíčně</dt>
+                  <dd>4&nbsp;990&nbsp;Kč</dd>
+                </div>
+                <div>
+                  <dt>20&nbsp;hodin měsíčně</dt>
+                  <dd>9&nbsp;990&nbsp;Kč</dd>
+                </div>
+                <div>
+                  <dt>40&nbsp;hodin měsíčně</dt>
+                  <dd>19&nbsp;990&nbsp;Kč</dd>
+                </div>
+              </dl>
+              <p class="service-text open-sans-font">
                 Před každou novou verzí ověřím, že funguje to nové
                 a&nbsp;nerozbilo se to staré. Skončit můžete kdykoliv ke konci
                 měsíce.
               </p>
             </article>
           </div>
-          <div class="col-lg-4 d-flex">
-            <article class="service-card" id="website">
-              <i class="fa fa-globe service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Web na míru</h3>
-              <p class="service-price">
-                <strong>Od 19&nbsp;900&nbsp;Kč</strong>,
-                <span>následná péče od 900&nbsp;Kč měsíčně</span>
+          <div class="col-md-6 d-flex">
+            <article class="service-card" id="feature-design">
+              <p class="service-label open-sans-font">
+                Chcete web nebo aplikaci zlepšit
               </p>
-              <p class="open-sans-font">
+              <div class="service-title">
+                <i
+                  class="fa fa-lightbulb-o service-icon"
+                  aria-hidden="true"
+                ></i>
+                <h3 class="poppins-font text-uppercase">Návrh nových funkcí</h3>
+              </div>
+              <p class="service-price">
+                <strong>Od 2&nbsp;490&nbsp;Kč</strong> <span>za funkci</span>
+              </p>
+              <p class="service-text open-sans-font">
+                Navrhnu, co přidat nebo vylepšit, aby se s&nbsp;vaším webem nebo
+                aplikací lidem líp pracovalo. U&nbsp;každé funkce dostanete
+                popis krok za krokem, jednoduchý náčrt obrazovek a&nbsp;cenu za
+                postavení. Když si ji u&nbsp;mě necháte postavit, cenu návrhu
+                odečtu.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 d-flex">
+            <article class="service-card" id="website">
+              <p class="service-label open-sans-font">Potřebujete web</p>
+              <div class="service-title">
+                <i class="fa fa-globe service-icon" aria-hidden="true"></i>
+                <h3 class="poppins-font text-uppercase">Web na míru</h3>
+              </div>
+              <dl class="service-options open-sans-font">
+                <div>
+                  <dt>Jedna stránka</dt>
+                  <dd>od 4&nbsp;990&nbsp;Kč</dd>
+                </div>
+                <div>
+                  <dt>Do 5&nbsp;stránek</dt>
+                  <dd>od 9&nbsp;990&nbsp;Kč</dd>
+                </div>
+                <div>
+                  <dt>Péče, nepovinná</dt>
+                  <dd>od 990&nbsp;Kč měsíčně</dd>
+                </div>
+              </dl>
+              <p class="service-text open-sans-font">
                 Postavím rychlý a&nbsp;přehledný web, který se dobře používá
-                i&nbsp;na telefonu. V&nbsp;péči jsou zálohy, dohled
-                a&nbsp;hodina drobných úprav každý měsíc.
+                i&nbsp;na telefonu. Texty a&nbsp;fotky dodáte vy. V&nbsp;péči
+                jsou zálohy, dohled a&nbsp;hodina drobných úprav každý měsíc.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 d-flex">
+            <article class="service-card" id="web-app">
+              <p class="service-label open-sans-font">Potřebujete aplikaci</p>
+              <div class="service-title">
+                <i class="fa fa-laptop service-icon" aria-hidden="true"></i>
+                <h3 class="poppins-font text-uppercase">Webová aplikace</h3>
+              </div>
+              <p class="service-price">
+                <strong>Od 24&nbsp;990&nbsp;Kč</strong>
+              </p>
+              <p class="service-text open-sans-font">
+                Třeba malý interní nástroj s&nbsp;přihlášením, databází
+                a&nbsp;několika obrazovkami. Přesnou cenu potvrdím podle zadání.
               </p>
             </article>
           </div>
@@ -507,27 +657,29 @@
           </h2>
           <ol class="service-steps open-sans-font">
             <li>
-              Pošlete mi odkaz a&nbsp;dvě věty o&nbsp;tom, komu aplikace slouží.
+              Napište mi, co potřebujete, a&nbsp;pošlete odkaz, pokud už něco
+              máte.
             </li>
             <li>Do dvou pracovních dnů potvrdím rozsah, cenu a&nbsp;termín.</li>
             <li>
-              Zaplatíte předem a&nbsp;založíte mi zkušební účet, pokud je
-              potřeba.
+              Test i&nbsp;návrh platíte předem, pravidelné testování vždy na
+              začátku měsíce. U&nbsp;oprav, webů a&nbsp;aplikací zaplatíte
+              polovinu předem a&nbsp;polovinu po předání.
             </li>
             <li>
-              Dostanete report a&nbsp;písemně se můžete doptat na cokoliv
-              v&nbsp;něm.
+              Dostanete report, návrh, web nebo aplikaci a&nbsp;písemně se
+              můžete doptat na cokoliv.
             </li>
           </ol>
           <!-- How It Works Ends -->
         </div>
       </div>
       <div class="container">
-        <!-- Who Tests Starts -->
+        <!-- Who Does the Work Starts -->
         <h2
           class="text-uppercase pb-4 mb-0 text-left text-sm-center custom-title ft-wt-600"
         >
-          Kdo aplikaci prochází
+          Kdo na tom bude pracovat
         </h2>
         <p class="service-lead open-sans-font text-left text-sm-center">
           Jmenuju se Matěj Kadlec a&nbsp;v&nbsp;IT pracuju přes pět let. Prošel
@@ -535,7 +687,7 @@
           většinou poznám nejen to, že něco nefunguje, ale i&nbsp;proč.
         </p>
         <!-- Link to the League Analysis read-only demo goes here -->
-        <!-- Who Tests Ends -->
+        <!-- Who Does the Work Ends -->
         <hr class="separator service-separator" />
         <!-- Questions Start -->
         <h2
@@ -544,6 +696,13 @@
           Časté otázky
         </h2>
         <div class="row service-questions">
+          <div class="col-md-6 service-question">
+            <h3 class="poppins-font">Co znamená „od“?</h3>
+            <p class="open-sans-font">
+              Je to cena pro malý web nebo aplikaci. Přesnou částku dostanete
+              předem a&nbsp;změní se jen tehdy, když změníte zadání.
+            </p>
+          </div>
           <div class="col-md-6 service-question">
             <h3 class="poppins-font">Musíme si volat?</h3>
             <p class="open-sans-font">
@@ -573,12 +732,18 @@
               Ano. Stačí, když jdou projít hlavní kroky.
             </p>
           </div>
+          <div class="col-md-6 service-question">
+            <h3 class="poppins-font">Můžu chtít i&nbsp;něco jiného?</h3>
+            <p class="open-sans-font">
+              Klidně napište. Když to neumím udělat dobře, řeknu vám to rovnou.
+            </p>
+          </div>
         </div>
         <!-- Questions End -->
         <div class="service-contact">
           <a
             class="button"
-            href="mailto:info@matejkadlec.cz?subject=Test%20aplikace&amp;body=Odkaz%20na%20aplikaci%3A%0D%0AKomu%20slou%C5%BE%C3%AD%3A"
+            href="mailto:info@matejkadlec.cz?subject=Web%20nebo%20aplikace&amp;body=Co%20pot%C5%99ebuju%3A%0D%0AOdkaz%2C%20pokud%20u%C5%BE%20existuje%3A"
           >
             <span class="button-text">Napsat mi</span>
             <span
@@ -661,8 +826,8 @@
     </footer>
 
     <!-- Template JS Files -->
-    <script src="assets/js/preloader.min.js?v=20261224"></script>
-    <script src="assets/js/revealator.js?v=20261224"></script>
-    <script src="assets/js/custom.js?v=20261224"></script>
+    <script src="assets/js/preloader.min.js?v=20261224b"></script>
+    <script src="assets/js/revealator.js?v=20261224b"></script>
+    <script src="assets/js/custom.js?v=20261224b"></script>
   </body>
 </html>
