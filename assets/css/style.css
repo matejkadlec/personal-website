@@ -19,6 +19,8 @@ Version: 1.0
     + About
       - Resume
       - Skills
+    - Projects
+    - Services
   - Responsive Design Styles (incl. Mobile Navigation)
   - Accent Colour (#ffb400)
   - Custom Footer
@@ -965,6 +967,303 @@ html.lightbox-open {
   .projects .project-link,
   .lightbox-img,
   .lightbox-btn {
+    transition: none;
+  }
+}
+
+/*** Services ***/
+
+.services .main-content {
+  padding-bottom: 60px;
+}
+
+.services .service-lead {
+  max-width: 68ch;
+  margin: 0 auto 30px;
+  color: #eee;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* E-mail button with the address as text, for visitors without a mail
+   client */
+.services .service-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 24px;
+}
+
+.services .service-email {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* .button removes the outline with !important */
+.services .button:focus-visible {
+  outline: 2px solid #fff !important;
+  outline-offset: 3px;
+}
+
+/* Offers: the app test at full width, the others as cards below it */
+
+/* Links to an offer (/services#app-test): the browser jumps there during the
+   100px slide-up, and phones have the fixed title bar on top */
+.services article[id] {
+  scroll-margin-top: 120px;
+}
+
+.services .service-featured,
+.services .service-card {
+  background-color: #161616;
+  border: 1px solid #252525;
+  border-radius: 12px;
+}
+
+.services .service-featured {
+  margin: 50px 0 30px;
+  padding: 40px;
+  border: 2px solid #ffb400;
+}
+
+.services .service-card {
+  width: 100%;
+  margin-bottom: 30px;
+  padding: 26px 24px 8px;
+}
+
+.services .service-icon {
+  width: 46px;
+  height: 46px;
+  line-height: 46px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #252525;
+  color: #ffb400;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.services .service-card h3 {
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.services .service-featured h3 {
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.services .service-price {
+  margin-bottom: 14px;
+  color: #ddd;
+  font-size: 14px;
+}
+
+.services .service-price strong {
+  color: #ffb400;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* The rest of the price moves to the next line as a whole when it doesn't
+   fit next to the amount */
+.services .service-price span {
+  display: inline-block;
+}
+
+.services .service-featured .service-price {
+  margin-bottom: 0;
+  font-size: 16px;
+}
+
+.services .service-featured .service-price strong {
+  font-size: 46px;
+  line-height: 1.2;
+}
+
+.services .service-card p.open-sans-font {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.services .service-points {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #eee;
+  font-size: 15px;
+}
+
+.services .service-points li {
+  position: relative;
+  padding-left: 24px;
+}
+
+.services .service-points li + li {
+  margin-top: 12px;
+}
+
+.services .service-points li:before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 11px;
+  width: 10px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+/* How it works */
+
+.services .separator-section {
+  margin-top: 30px;
+}
+
+.services .service-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  margin: 0;
+  padding: 0 0 50px;
+  list-style: none;
+  counter-reset: step;
+  color: #eee;
+  font-size: 15px;
+}
+
+.services .service-steps li {
+  counter-increment: step;
+}
+
+.services .service-steps li:before {
+  content: counter(step);
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  background-color: #ffb400;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 40px;
+  text-align: center;
+}
+
+/* Questions */
+
+.services .service-separator {
+  margin: 50px auto 0;
+}
+
+.services .service-question h3 {
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.services .service-question p {
+  color: #ccc;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.services .service-questions + .service-contact {
+  margin-top: 20px;
+}
+
+@media (max-width: 991px) {
+  .services .service-featured {
+    padding: 30px;
+  }
+
+  .services .service-featured .service-price {
+    margin-bottom: 24px;
+  }
+
+  .services .service-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Keeps the links of the closed menu out of the tab order */
+  .services #menuToggle input:not(:checked) ~ #menu {
+    visibility: hidden;
+    transition:
+      transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1),
+      visibility 0s 0.5s;
+  }
+
+  /* Without this, the 2s delay of the links (see #menu li a) would also
+     hold back their visibility when the menu opens */
+  .services #menu li a {
+    transition: none;
+  }
+}
+
+/* 576px like the .main-content > .container padding this follows */
+@media (max-width: 576px) {
+  .services .main-content .separator-section > .container {
+    padding: 0 25px;
+  }
+
+  .services article[id] {
+    scroll-margin-top: 170px;
+  }
+}
+
+@media (max-width: 575px) {
+  .services .service-lead {
+    font-size: 15px;
+  }
+
+  .services .service-contact {
+    justify-content: flex-start;
+  }
+
+  .services .service-featured {
+    margin-top: 40px;
+    padding: 24px 20px;
+  }
+
+  .services .service-featured h3 {
+    font-size: 21px;
+  }
+
+  .services .service-featured .service-price strong {
+    font-size: 38px;
+  }
+
+  .services .service-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .services .service-steps li {
+    position: relative;
+    min-height: 40px;
+    padding: 8px 0 0 56px;
+  }
+
+  .services .service-steps li:before {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services [class*="revealator-"] {
+    transform: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+  }
+
+  .services .button,
+  .services .button:before,
+  .services .button .button-text {
     transition: none;
   }
 }

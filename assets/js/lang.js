@@ -22,6 +22,8 @@
     "/o-mne": "o-mne.html",
     "/projects": "projects.html",
     "/projekty": "projekty.html",
+    "/services": "services.html",
+    "/sluzby": "sluzby.html",
   };
   const CRAWLER_PATTERN = /bot|crawl|spider|slurp|lighthouse|inspectiontool/i;
 
