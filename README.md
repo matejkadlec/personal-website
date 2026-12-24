@@ -20,12 +20,14 @@ my CV, GitHub and LinkedIn.
   flags; a manual choice is remembered. The CV download follows the language.
 - **Projects page** – featured projects with screenshot galleries and a
   keyboard-friendly lightbox, plus compact cards for smaller projects.
+- **Services page** – app testing and the other services I offer, with prices,
+  how it works and answers to common questions.
 - **Lightweight** – plain HTML, CSS and vanilla JavaScript: no JavaScript
   framework, no build step and about 13 KB of JavaScript.
 - **SEO-friendly** – canonical URLs, hreflang links between the language
   versions, Open Graph and X cards, JSON-LD structured data (`Person`,
-  `WebSite`, `ProfilePage` and `CollectionPage` with breadcrumbs) and a
-  sitemap.
+  `WebSite`, `ProfilePage`, `CollectionPage` with breadcrumbs, and `Service`
+  with prices) and a sitemap.
 - **Responsive** – a desktop layout with side navigation and a mobile layout
   with a slide-in menu, plus scroll reveal animations.
 - **Accessible** – semantic headings, descriptive alt texts and labelled

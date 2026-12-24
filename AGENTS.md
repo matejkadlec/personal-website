@@ -16,6 +16,8 @@ cs.html                 Home page, Czech (served at /cs)
 o-mne.html              About page, Czech (served at /o-mne)
 projects.html           Projects page, English (served at /projects)
 projekty.html           Projects page, Czech (served at /projekty)
+services.html           Services page, English (served at /services)
+sluzby.html             Services page, Czech (served at /sluzby)
 .htaccess               Apache config: canonical redirects, clean URLs, caching
 sitemap.xml, robots.txt Crawler files
 manifest.json           Web app manifest
@@ -38,8 +40,8 @@ assets/fonts/           Font Awesome 4.7 webfonts
 ## Languages
 
 - Every page exists twice, as complete static HTML: English (`index.html`,
-  `about-me.html`, `projects.html`) and Czech (`cs.html`, `o-mne.html`,
-  `projekty.html`). Each has its own
+  `about-me.html`, `projects.html`, `services.html`) and Czech (`cs.html`,
+  `o-mne.html`, `projekty.html`, `sluzby.html`). Each has its own
   `<html lang>`, title, meta description, canonical URL, Open Graph locale and
   JSON-LD, and the pairs are linked with `<link rel="alternate" hreflang>`
   (`en`, `cs`, and `x-default` = English).
@@ -55,11 +57,12 @@ assets/fonts/           Font Awesome 4.7 webfonts
 - The flags are links to the counterpart page; the current language has
   `aria-current="page"`, and clicking the other one stores the choice.
 - On `file://`, `lang.js` rewrites the root-relative page links (`/`,
-  `/about-me`, `/projects`, `/cs`, `/o-mne`, `/projekty`) to the `.html`
-  files (`FILE_NAMES`).
-- The navigation (desktop icon menu and mobile menu) lists Home, About me and
-  Projects in every page; the current page's item has the `active` class. A
-  new page also needs its item in the navigation of all pages.
+  `/about-me`, `/projects`, `/services`, `/cs`, `/o-mne`, `/projekty`,
+  `/sluzby`) to the `.html` files (`FILE_NAMES`).
+- The navigation (desktop icon menu and mobile menu) lists Home, About me,
+  Projects and Services in every page; the current page's item has the
+  `active` class. A new page also needs its item in the navigation of all
+  pages.
 - When changing content, edit both language versions and keep their markup
   identical apart from the text, so both render the same. A new page needs
   both files, hreflang links in both, an entry in `FILE_NAMES` in `lang.js`
@@ -70,7 +73,7 @@ assets/fonts/           Font Awesome 4.7 webfonts
   muted) plus a screen-reader prefix (`<span class="sr-only">Expert: </span>`);
   change both, in both `about-me.html` and `o-mne.html` (Czech level names:
   Expert, Pokročilý, Zdatný). The JSON-LD `knowsAbout` list names the main
-  skills and is the same in all six pages; update it if a main skill is
+  skills and is the same in all eight pages; update it if a main skill is
   added or removed.
 
 ## Projects page
@@ -98,6 +101,28 @@ assets/fonts/           Font Awesome 4.7 webfonts
 - A project with a private repository links to its live site and shows the
   "Private repository" note instead of a GitHub link.
 
+## Services page
+
+- Order: lead with the e-mail button, the app test (`.service-featured`), the
+  other three offers (`.service-card`, side by side from 992px), the steps
+  (`ol.service-steps`, numbered by a CSS counter), who tests, questions, and
+  the e-mail button again. The styles are the `.services` block in
+  `style.css`; no other page uses them.
+- The only action is an e-mail: both `.service-contact` buttons are the same
+  `mailto:` link with a prefilled subject and body (UTF-8 URL-encoded, `%0D%0A`
+  between the lines), with the address as plain text next to it. There is no
+  form, booking or payment.
+- Prices are in USD on the English page and in CZK on the Czech one, and each
+  page states them twice: in the text and in the JSON-LD `Service` offers.
+  Change both. The JSON-LD has the regular price of the app test, not the
+  introductory one, and no price for fixes, which are priced per report.
+- The two languages are written separately, not translated from each other.
+- HTML comments mark where the links to a sample report and to the League
+  Analysis demo will go.
+- Only on this page: a focus outline on `.button`, the closed mobile menu left
+  out of the tab order, and no reveal animation with
+  `prefers-reduced-motion`.
+
 ## Routing (.htaccess)
 
 Production is Apache 2.4 behind an OpenResty proxy that terminates TLS.
@@ -106,7 +131,8 @@ Production is Apache 2.4 behind an OpenResty proxy that terminates TLS.
   checks `REQUEST_SCHEME`, which Apache reports correctly behind the proxy).
 - `/index.html` -> `/`, `/page.html` -> `/page`, trailing slashes are dropped.
 - Extensionless top-level paths are served from the matching `.html` file
-  (`/about-me`, `/projects`, `/cs`, `/o-mne`, `/projekty`).
+  (`/about-me`, `/projects`, `/services`, `/cs`, `/o-mne`, `/projekty`,
+  `/sluzby`).
 - A broken `.htaccess` takes the whole site down (500), so test changes on a
   local Apache 2.4 before deploying. Probe it with curl:
   - the clean-URL, `.html` and trailing-slash rules don't check the host, so
@@ -119,8 +145,9 @@ Production is Apache 2.4 behind an OpenResty proxy that terminates TLS.
 
 - Each page has its own canonical URL, hreflang links, meta description, Open
   Graph/X tags and JSON-LD (`WebSite` + `Person`, plus `ProfilePage` on the
-  About pages and `CollectionPage` on the Projects pages). The `WebSite` and
-  `Person` entities are duplicated in all six pages (Czech pages have a Czech
+  About pages, `CollectionPage` on the Projects pages, and `WebPage` with four
+  `Service` entities on the Services pages). The `WebSite` and `Person`
+  entities are duplicated in all eight pages (Czech pages have a Czech
   `jobTitle`, `description` and school name), and `og:title`/`og:description`
   mirror `<title>`/the meta description; keep them in sync.
 - Update `<lastmod>` in `sitemap.xml` when a page or CV changes.
@@ -131,13 +158,13 @@ Production is Apache 2.4 behind an OpenResty proxy that terminates TLS.
 
 - HTML and PDFs are always revalidated; CSS/JS are cached for a month and are
   referenced with a `?v=YYYYMMDD` query. **When you change any CSS or JS file,
-  bump the `?v=` value in all six HTML files** (to today's date, or add a
+  bump the `?v=` value in all eight HTML files** (to today's date, or add a
   suffix such as `20261026b` if that value is already live).
 - Images (6 months for JPEG) and fonts are cached long-term: give a replaced
   image a new file name instead of overwriting it. The portrait's URL is used
   in: the `<img>` in `index.html` and `cs.html` (with width/height), the
   `style.css` background (then bump `?v=`), `og:image` (+ width/height) and
-  the JSON-LD `Person.image` in all six pages, and as the target of the
+  the JSON-LD `Person.image` in all eight pages, and as the target of the
   `.htaccess` redirect from the old `portrait.png` URL (keep that redirect).
 - Optimize images before adding them (the portrait is a quality-92 JPEG,
   842x842, with an sRGB profile).
@@ -168,7 +195,7 @@ Production is Apache 2.4 behind an OpenResty proxy that terminates TLS.
 
 - Open any page directly (`file://`): `lang.js` redirects and rewrites links to
   the `.html` files.
-- Or use a static server with clean URLs, e.g. `npx serve .` (all six pages
+- Or use a static server with clean URLs, e.g. `npx serve .` (all eight pages
   work; the `.htaccess` redirects only work on Apache).
 
 ## Deployment
