@@ -1006,54 +1006,90 @@ html.lightbox-open {
   outline-offset: 3px;
 }
 
-/* Offers: the app test at full width, the others as cards below it */
+/* Offers: a wide card with two connected steps (the test and fixing the
+   bugs), and separate cards below it */
 
 /* Links to an offer (/services#app-test): the browser jumps there during the
    100px slide-up, and phones have the fixed title bar on top */
-.services article[id] {
+.services article[id],
+.services .service-part {
   scroll-margin-top: 120px;
+}
+
+/* The steps start below the label of the wide card, which should stay in
+   view too */
+.services #app-test {
+  scroll-margin-top: 200px;
 }
 
 .services .service-featured,
 .services .service-card {
+  overflow: hidden;
   background-color: #161616;
-  border: 1px solid #252525;
+  border: 1px solid #333;
   border-radius: 12px;
 }
 
 .services .service-featured {
   margin: 50px 0 30px;
-  padding: 40px;
   border: 2px solid #ffb400;
 }
 
 .services .service-card {
   width: 100%;
   margin-bottom: 30px;
-  padding: 26px 24px 8px;
+  padding-bottom: 8px;
 }
 
-.services .service-icon {
-  width: 46px;
-  height: 46px;
-  line-height: 46px;
-  text-align: center;
-  border-radius: 50%;
-  background-color: #252525;
-  color: #ffb400;
-  font-size: 20px;
+/* Who the offer is for: a strip across the top of the card */
+.services .service-label {
+  margin: 0;
+  padding: 10px 28px;
+  border-bottom: 1px solid #333;
+  background-color: #1f1f1f;
+  color: #ccc;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.services .service-featured .service-label {
+  padding: 12px 40px;
+}
+
+.services .service-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.services .service-title h3 {
+  margin: 0;
+}
+
+.services .service-card > :not(.service-label) {
+  margin-left: 28px;
+  margin-right: 28px;
+}
+
+.services .service-card .service-title {
+  margin-top: 24px;
   margin-bottom: 16px;
 }
 
 .services .service-card h3 {
-  font-size: 17px;
-  margin: 0 0 10px;
+  font-size: 18px;
 }
 
-.services .service-featured h3 {
-  font-size: 26px;
-  font-weight: 600;
-  margin: 0 0 8px;
+.services .service-icon {
+  flex: none;
+  width: 42px;
+  height: 42px;
+  line-height: 42px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #252525;
+  color: #ffb400;
+  font-size: 19px;
 }
 
 .services .service-price {
@@ -1064,7 +1100,7 @@ html.lightbox-open {
 
 .services .service-price strong {
   color: #ffb400;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 700;
 }
 
@@ -1074,19 +1110,120 @@ html.lightbox-open {
   display: inline-block;
 }
 
-.services .service-featured .service-price {
-  margin-bottom: 0;
-  font-size: 16px;
-}
-
-.services .service-featured .service-price strong {
-  font-size: 46px;
-  line-height: 1.2;
-}
-
-.services .service-card p.open-sans-font {
+.services .service-text {
   color: #ccc;
   font-size: 14px;
+}
+
+/* Prices with several options: the option on the left, the price on the
+   right */
+.services .service-options {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.services .service-options div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 16px;
+  padding: 9px 0;
+  border-bottom: 1px solid #2b2b2b;
+}
+
+.services .service-options div:first-child {
+  padding-top: 0;
+}
+
+.services .service-options dt {
+  color: #eee;
+  font-weight: 400;
+}
+
+.services .service-options dd {
+  flex: none;
+  margin: 0 0 0 auto;
+  color: #ffb400;
+  font-weight: 700;
+}
+
+/* The two steps of the wide card, with an arrow between them */
+
+.services .service-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 17fr) auto minmax(0, 10fr);
+  gap: 32px;
+  padding: 32px 40px 36px;
+}
+
+.services .service-flow .service-title {
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.services .service-flow h3 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.services .service-number {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #ffb400;
+  border-radius: 50%;
+  color: #ffb400;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 22px;
+  text-align: center;
+}
+
+.services #app-test .service-price {
+  margin-bottom: 20px;
+}
+
+.services #app-test .service-price strong {
+  display: block;
+  font-size: 42px;
+  line-height: 1.25;
+}
+
+.services .service-flow .service-text {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+/* A thin arrow level with the prices; it points down when the steps stack */
+.services .service-arrow {
+  position: relative;
+  width: 46px;
+  height: 12px;
+  margin-top: 50px;
+}
+
+.services .service-arrow:before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 0;
+  right: 1px;
+  height: 2px;
+  background-color: #ffb400;
+}
+
+.services .service-arrow:after {
+  content: "";
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  width: 10px;
+  height: 10px;
+  border: solid #ffb400;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
 }
 
 .services .service-points {
@@ -1175,13 +1312,34 @@ html.lightbox-open {
   margin-top: 20px;
 }
 
+@media (min-width: 992px) {
+  .services #fixes {
+    scroll-margin-top: 200px;
+  }
+}
+
+/* Keeps the title of the second step on one line, level with the first */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .services .service-flow {
+    gap: 20px;
+  }
+}
+
 @media (max-width: 991px) {
-  .services .service-featured {
-    padding: 30px;
+  .services .service-featured .service-label {
+    padding: 12px 30px;
   }
 
-  .services .service-featured .service-price {
-    margin-bottom: 24px;
+  .services .service-flow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding: 28px 30px 30px;
+  }
+
+  .services .service-arrow {
+    justify-self: center;
+    margin: 17px 0;
+    transform: rotate(90deg);
   }
 
   .services .service-steps {
@@ -1209,8 +1367,13 @@ html.lightbox-open {
     padding: 0 25px;
   }
 
-  .services article[id] {
+  .services article[id],
+  .services .service-part {
     scroll-margin-top: 170px;
+  }
+
+  .services #app-test {
+    scroll-margin-top: 240px;
   }
 }
 
@@ -1225,15 +1388,32 @@ html.lightbox-open {
 
   .services .service-featured {
     margin-top: 40px;
+  }
+
+  .services .service-label,
+  .services .service-featured .service-label {
+    padding: 10px 20px;
+  }
+
+  .services .service-card > :not(.service-label) {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  .services .service-flow {
     padding: 24px 20px;
   }
 
-  .services .service-featured h3 {
-    font-size: 21px;
+  .services .service-flow h3 {
+    font-size: 18px;
   }
 
-  .services .service-featured .service-price strong {
-    font-size: 38px;
+  .services #app-test .service-price strong {
+    font-size: 36px;
+  }
+
+  .services #fixes .service-price strong {
+    font-size: 19px;
   }
 
   .services .service-steps {

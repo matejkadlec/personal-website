@@ -2,12 +2,12 @@
 <html lang="en" style="background-color: #111">
   <head>
     <meta charset="utf-8" />
-    <title>App testing through a new user’s eyes | Matěj Kadlec</title>
+    <title>Website and app testing and development | Matěj Kadlec</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta
       name="description"
-      content="I use your app like a first-time visitor and send a clear report with bugs and suggestions within five working days. Fixed price, no calls needed."
+      content="I test, fix and build websites and web apps. Clear prices, a written report within five working days and no calls needed."
     />
     <meta name="author" content="Matěj Kadlec" />
     <link rel="canonical" href="https://matejkadlec.cz/services" />
@@ -22,7 +22,7 @@
       hreflang="x-default"
       href="https://matejkadlec.cz/services"
     />
-    <script src="assets/js/lang.js?v=20261224"></script>
+    <script src="assets/js/lang.js?v=20261224b"></script>
 
     <!-- Social previews (Open Graph, X) -->
     <meta property="og:type" content="website" />
@@ -32,11 +32,11 @@
     <meta property="og:url" content="https://matejkadlec.cz/services" />
     <meta
       property="og:title"
-      content="App testing through a new user’s eyes | Matěj Kadlec"
+      content="Website and app testing and development | Matěj Kadlec"
     />
     <meta
       property="og:description"
-      content="I use your app like a first-time visitor and send a clear report with bugs and suggestions within five working days. Fixed price, no calls needed."
+      content="I test, fix and build websites and web apps. Clear prices, a written report within five working days and no calls needed."
     />
     <meta
       property="og:image"
@@ -90,11 +90,11 @@
     />
 
     <!-- Template CSS Files -->
-    <link href="assets/css/bootstrap.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/preloader.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/font-awesome.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/revealator.min.css?v=20261224" rel="stylesheet" />
-    <link href="assets/css/style.css?v=20261224" rel="stylesheet" />
+    <link href="assets/css/bootstrap.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/preloader.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/revealator.min.css?v=20261224b" rel="stylesheet" />
+    <link href="assets/css/style.css?v=20261224b" rel="stylesheet" />
 
     <script type="application/ld+json">
       {
@@ -104,8 +104,8 @@
             "@type": "WebPage",
             "@id": "https://matejkadlec.cz/services#page",
             "url": "https://matejkadlec.cz/services",
-            "name": "App testing through a new user’s eyes | Matěj Kadlec",
-            "description": "I use your app like a first-time visitor and send a clear report with bugs and suggestions within five working days. Fixed price, no calls needed.",
+            "name": "Website and app testing and development | Matěj Kadlec",
+            "description": "I test, fix and build websites and web apps. Clear prices, a written report within five working days and no calls needed.",
             "inLanguage": "en",
             "isPartOf": {
               "@id": "https://matejkadlec.cz/#website"
@@ -124,7 +124,13 @@
                 "@id": "https://matejkadlec.cz/services#monthly-testing"
               },
               {
+                "@id": "https://matejkadlec.cz/services#feature-design"
+              },
+              {
                 "@id": "https://matejkadlec.cz/services#website"
+              },
+              {
+                "@id": "https://matejkadlec.cz/services#web-app"
               }
             ],
             "breadcrumb": {
@@ -202,49 +208,93 @@
           {
             "@type": "Service",
             "@id": "https://matejkadlec.cz/services#app-test",
-            "name": "App test",
-            "description": "I use your app like a first-time visitor and send a clear report with bugs and suggestions within five working days. Fixed price, no calls needed.",
+            "name": "Website or app test",
+            "description": "I go through your website or app like a first-time visitor and send you a clear report with bugs and suggestions.",
             "url": "https://matejkadlec.cz/services#app-test",
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
             },
             "offers": {
               "@type": "Offer",
-              "price": "299",
-              "priceCurrency": "USD"
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "minPrice": "219",
+                "priceCurrency": "USD"
+              }
             }
           },
           {
             "@type": "Service",
             "@id": "https://matejkadlec.cz/services#fixes",
-            "name": "Fixing what I found",
-            "description": "You choose what to fix, and you know the price before I start. You can also hand the report to your own developer.",
+            "name": "Fixing the bugs",
+            "description": "Optional. You choose what to fix, and you know the price before I start. You can also hand the report to your own developer.",
             "url": "https://matejkadlec.cz/services#fixes",
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
             },
             "offers": {
               "@type": "Offer",
-              "description": "Fixed price based on the report"
+              "description": "Price based on the report"
             }
           },
           {
             "@type": "Service",
             "@id": "https://matejkadlec.cz/services#monthly-testing",
-            "name": "Monthly testing",
+            "name": "Regular testing",
             "description": "Before each release, I check that the new parts work and the old ones didn’t break. You can stop at the end of any month.",
             "url": "https://matejkadlec.cz/services#monthly-testing",
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
             },
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "10 hours a month",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "219",
+                  "priceCurrency": "USD",
+                  "unitCode": "MON"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "20 hours a month",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "439",
+                  "priceCurrency": "USD",
+                  "unitCode": "MON"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "40 hours a month",
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "price": "879",
+                  "priceCurrency": "USD",
+                  "unitCode": "MON"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://matejkadlec.cz/services#feature-design",
+            "name": "New feature design",
+            "description": "I suggest what to add or improve so your website or app is easier to use. For each feature, you get a step-by-step description, a simple sketch of the screens and a price for building it. If I build it for you, I deduct the price of the design.",
+            "url": "https://matejkadlec.cz/services#feature-design",
+            "provider": {
+              "@id": "https://matejkadlec.cz/#person"
+            },
             "offers": {
               "@type": "Offer",
-              "description": "up to 10 hours",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
-                "price": "350",
+                "minPrice": "109",
                 "priceCurrency": "USD",
-                "unitCode": "MON"
+                "unitText": "feature"
               }
             }
           },
@@ -252,7 +302,7 @@
             "@type": "Service",
             "@id": "https://matejkadlec.cz/services#website",
             "name": "Custom website",
-            "description": "I build fast, clear websites that work well on a phone. Care covers backups, monitoring and an hour of small changes each month.",
+            "description": "I build fast, clear websites that work well on a phone. You provide the texts and photos. Care covers backups, monitoring and an hour of small changes each month.",
             "url": "https://matejkadlec.cz/services#website",
             "provider": {
               "@id": "https://matejkadlec.cz/#person"
@@ -260,25 +310,51 @@
             "offers": [
               {
                 "@type": "Offer",
-                "name": "Custom website",
+                "name": "One page",
                 "priceSpecification": {
                   "@type": "PriceSpecification",
-                  "minPrice": "900",
+                  "minPrice": "219",
                   "priceCurrency": "USD"
                 }
               },
               {
                 "@type": "Offer",
-                "name": "Care",
-                "description": "Care covers backups, monitoring and an hour of small changes each month.",
+                "name": "Up to 5 pages",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "minPrice": "439",
+                  "priceCurrency": "USD"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Care, optional",
                 "priceSpecification": {
                   "@type": "UnitPriceSpecification",
-                  "minPrice": "40",
+                  "minPrice": "39",
                   "priceCurrency": "USD",
                   "unitCode": "MON"
                 }
               }
             ]
+          },
+          {
+            "@type": "Service",
+            "@id": "https://matejkadlec.cz/services#web-app",
+            "name": "Web application",
+            "description": "For example, a small internal tool with a sign-in, a database and a few screens. I confirm the exact price once I know what you need.",
+            "url": "https://matejkadlec.cz/services#web-app",
+            "provider": {
+              "@id": "https://matejkadlec.cz/#person"
+            },
+            "offers": {
+              "@type": "Offer",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "minPrice": "1099",
+                "priceCurrency": "USD"
+              }
+            }
           }
         ]
       }
@@ -390,18 +466,18 @@
         <h2
           class="text-uppercase pb-4 mb-0 text-left text-sm-center custom-title ft-wt-600"
         >
-          I test your app before your customers do
+          I test and build websites and apps
         </h2>
         <p class="service-lead open-sans-font text-left text-sm-center">
-          I go through it like someone who has never seen it before. You get a
-          clear report with the bugs, the places where people get lost, and the
-          features they would miss. Everything happens in writing, so you don’t
-          need to book a call.
+          I go through your website or app like a first-time visitor and send
+          you a clear report with bugs and suggestions. And if you don’t have
+          one yet, I can build it for you. Everything happens in writing, so you
+          don’t need to book a call.
         </p>
         <div class="service-contact">
           <a
             class="button"
-            href="mailto:info@matejkadlec.cz?subject=App%20test&amp;body=Link%20to%20the%20app%3A%0D%0AWho%20it%20is%20for%3A"
+            href="mailto:info@matejkadlec.cz?subject=Website%20or%20app&amp;body=What%20I%20need%3A%0D%0ALink%2C%20if%20there%20is%20one%3A"
           >
             <span class="button-text">Write to me</span>
             <span
@@ -414,75 +490,158 @@
         </div>
         <!-- Lead Ends -->
         <!-- Offers Start -->
-        <article class="service-featured" id="app-test">
-          <div class="row align-items-center">
-            <div class="col-lg-5">
-              <i class="fa fa-search service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">App test</h3>
+        <article class="service-featured">
+          <p class="service-label open-sans-font">
+            You already have a website or an app
+          </p>
+          <div class="service-flow">
+            <div class="service-part" id="app-test">
+              <div class="service-title">
+                <span class="service-number">1</span>
+                <h3 class="poppins-font text-uppercase">Website or app test</h3>
+              </div>
               <p class="service-price">
-                <strong>$299</strong>, <span>first five clients $149</span>
+                <strong>From $219</strong>
+                <span
+                  >First five clients $109 in exchange for an honest public
+                  review</span
+                >
               </p>
-            </div>
-            <div class="col-lg-7">
               <ul class="service-points open-sans-font">
                 <li>
                   I go through the main paths on desktop and at phone size.
                 </li>
                 <li>
-                  Every bug comes with steps to repeat it and a screenshot.
+                  Every bug comes with steps to repeat it, a screenshot, its
+                  severity and a suggested fix.
                 </li>
-                <li>Each finding has a severity and a suggested fix.</li>
                 <li>
-                  A separate list covers features a new user would look for and
-                  not find.
+                  A short list covers features a new user would look for and not
+                  find.
                 </li>
                 <li>
                   You get the report within five working days of payment, plus
                   one free check of the fixes if you ask within 30&nbsp;days of
                   the report.
                 </li>
+                <li>
+                  I confirm the price before you pay, and it doesn’t change
+                  after that.
+                </li>
               </ul>
+            </div>
+            <span class="service-arrow" aria-hidden="true"></span>
+            <div class="service-part" id="fixes">
+              <div class="service-title">
+                <span class="service-number">2</span>
+                <h3 class="poppins-font text-uppercase">Fixing the bugs</h3>
+              </div>
+              <p class="service-price">
+                <strong>Price based on the report</strong>
+              </p>
+              <p class="service-text open-sans-font">
+                Optional. You choose what to fix, and you know the price before
+                I start. You can also hand the report to your own developer.
+              </p>
             </div>
           </div>
         </article>
         <div class="row service-cards">
-          <div class="col-lg-4 d-flex">
-            <article class="service-card" id="fixes">
-              <i class="fa fa-wrench service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Fixing what I found</h3>
-              <p class="service-price">
-                <strong>Fixed price</strong> <span>based on the report</span>
-              </p>
-              <p class="open-sans-font">
-                You choose what to fix, and you know the price before I start.
-                You can also hand the report to your own developer.
-              </p>
-            </article>
-          </div>
-          <div class="col-lg-4 d-flex">
+          <div class="col-md-6 d-flex">
             <article class="service-card" id="monthly-testing">
-              <i class="fa fa-refresh service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Monthly testing</h3>
-              <p class="service-price">
-                <strong>$350 a month</strong>, <span>up to 10&nbsp;hours</span>
+              <p class="service-label open-sans-font">
+                You release new versions often
               </p>
-              <p class="open-sans-font">
+              <div class="service-title">
+                <i class="fa fa-refresh service-icon" aria-hidden="true"></i>
+                <h3 class="poppins-font text-uppercase">Regular testing</h3>
+              </div>
+              <dl class="service-options open-sans-font">
+                <div>
+                  <dt>10&nbsp;hours a month</dt>
+                  <dd>$219</dd>
+                </div>
+                <div>
+                  <dt>20&nbsp;hours a month</dt>
+                  <dd>$439</dd>
+                </div>
+                <div>
+                  <dt>40&nbsp;hours a month</dt>
+                  <dd>$879</dd>
+                </div>
+              </dl>
+              <p class="service-text open-sans-font">
                 Before each release, I check that the new parts work and the old
                 ones didn’t break. You can stop at the end of any month.
               </p>
             </article>
           </div>
-          <div class="col-lg-4 d-flex">
-            <article class="service-card" id="website">
-              <i class="fa fa-globe service-icon" aria-hidden="true"></i>
-              <h3 class="poppins-font text-uppercase">Custom website</h3>
-              <p class="service-price">
-                <strong>From $900</strong>, <span>care from $40 a month</span>
+          <div class="col-md-6 d-flex">
+            <article class="service-card" id="feature-design">
+              <p class="service-label open-sans-font">
+                You want to improve what you have
               </p>
-              <p class="open-sans-font">
-                I build fast, clear websites that work well on a phone. Care
-                covers backups, monitoring and an hour of small changes each
-                month.
+              <div class="service-title">
+                <i
+                  class="fa fa-lightbulb-o service-icon"
+                  aria-hidden="true"
+                ></i>
+                <h3 class="poppins-font text-uppercase">New feature design</h3>
+              </div>
+              <p class="service-price">
+                <strong>From $109</strong> <span>per feature</span>
+              </p>
+              <p class="service-text open-sans-font">
+                I suggest what to add or improve so your website or app is
+                easier to use. For each feature, you get a step-by-step
+                description, a simple sketch of the screens and a price for
+                building it. If I build it for you, I deduct the price of the
+                design.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 d-flex">
+            <article class="service-card" id="website">
+              <p class="service-label open-sans-font">You need a website</p>
+              <div class="service-title">
+                <i class="fa fa-globe service-icon" aria-hidden="true"></i>
+                <h3 class="poppins-font text-uppercase">Custom website</h3>
+              </div>
+              <dl class="service-options open-sans-font">
+                <div>
+                  <dt>One page</dt>
+                  <dd>from $219</dd>
+                </div>
+                <div>
+                  <dt>Up to 5&nbsp;pages</dt>
+                  <dd>from $439</dd>
+                </div>
+                <div>
+                  <dt>Care, optional</dt>
+                  <dd>from $39 a month</dd>
+                </div>
+              </dl>
+              <p class="service-text open-sans-font">
+                I build fast, clear websites that work well on a phone. You
+                provide the texts and photos. Care covers backups, monitoring
+                and an hour of small changes each month.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 d-flex">
+            <article class="service-card" id="web-app">
+              <p class="service-label open-sans-font">You need an app</p>
+              <div class="service-title">
+                <i class="fa fa-laptop service-icon" aria-hidden="true"></i>
+                <h3 class="poppins-font text-uppercase">Web application</h3>
+              </div>
+              <p class="service-price">
+                <strong>From $1,099</strong>
+              </p>
+              <p class="service-text open-sans-font">
+                For example, a small internal tool with a sign-in, a database
+                and a few screens. I confirm the exact price once I know what
+                you need.
               </p>
             </article>
           </div>
@@ -498,27 +657,33 @@
             How it works
           </h2>
           <ol class="service-steps open-sans-font">
-            <li>Send me a link and two sentences about who the app is for.</li>
+            <li>
+              Tell me what you need and send a link if you already have
+              something.
+            </li>
             <li>
               Within two working days, I confirm the scope, the price and the
               date.
             </li>
             <li>
-              You pay upfront and give me a test account if one is needed.
+              Tests and designs are paid upfront, regular testing at the start
+              of each month. For fixes, websites and apps, you pay half upfront
+              and half after handover.
             </li>
             <li>
-              You get the report and can ask me anything about it in writing.
+              You get the report, the design, the website or the app, and can
+              ask me anything about it in writing.
             </li>
           </ol>
           <!-- How It Works Ends -->
         </div>
       </div>
       <div class="container">
-        <!-- Who Tests Starts -->
+        <!-- Who Does the Work Starts -->
         <h2
           class="text-uppercase pb-4 mb-0 text-left text-sm-center custom-title ft-wt-600"
         >
-          Who tests your app
+          Who does the work
         </h2>
         <p class="service-lead open-sans-font text-left text-sm-center">
           I’m Matěj Kadlec, a developer from Czechia with more than five years
@@ -527,7 +692,7 @@
           broken, but also why.
         </p>
         <!-- Link to the League Analysis read-only demo goes here -->
-        <!-- Who Tests Ends -->
+        <!-- Who Does the Work Ends -->
         <hr class="separator service-separator" />
         <!-- Questions Start -->
         <h2
@@ -536,6 +701,13 @@
           Questions
         </h2>
         <div class="row service-questions">
+          <div class="col-md-6 service-question">
+            <h3 class="poppins-font">What does “from” mean?</h3>
+            <p class="open-sans-font">
+              It’s the price for a small website or app. You get the exact price
+              before you pay, and it only changes if you change what you want.
+            </p>
+          </div>
           <div class="col-md-6 service-question">
             <h3 class="poppins-font">Do we need a call?</h3>
             <p class="open-sans-font">
@@ -562,12 +734,19 @@
               Yes, as long as the main steps can be completed.
             </p>
           </div>
+          <div class="col-md-6 service-question">
+            <h3 class="poppins-font">Can I ask for something else?</h3>
+            <p class="open-sans-font">
+              Yes, write to me. If it’s something I can’t do well, I’ll tell you
+              right away.
+            </p>
+          </div>
         </div>
         <!-- Questions End -->
         <div class="service-contact">
           <a
             class="button"
-            href="mailto:info@matejkadlec.cz?subject=App%20test&amp;body=Link%20to%20the%20app%3A%0D%0AWho%20it%20is%20for%3A"
+            href="mailto:info@matejkadlec.cz?subject=Website%20or%20app&amp;body=What%20I%20need%3A%0D%0ALink%2C%20if%20there%20is%20one%3A"
           >
             <span class="button-text">Write to me</span>
             <span
@@ -650,8 +829,8 @@
     </footer>
 
     <!-- Template JS Files -->
-    <script src="assets/js/preloader.min.js?v=20261224"></script>
-    <script src="assets/js/revealator.js?v=20261224"></script>
-    <script src="assets/js/custom.js?v=20261224"></script>
+    <script src="assets/js/preloader.min.js?v=20261224b"></script>
+    <script src="assets/js/revealator.js?v=20261224b"></script>
+    <script src="assets/js/custom.js?v=20261224b"></script>
   </body>
 </html>

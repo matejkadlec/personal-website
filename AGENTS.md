@@ -103,19 +103,29 @@ assets/fonts/           Font Awesome 4.7 webfonts
 
 ## Services page
 
-- Order: lead with the e-mail button, the app test (`.service-featured`), the
-  other three offers (`.service-card`, side by side from 992px), the steps
-  (`ol.service-steps`, numbered by a CSS counter), who tests, questions, and
-  the e-mail button again. The styles are the `.services` block in
-  `style.css`; no other page uses them.
+- Order: lead with the e-mail button, the offers, how it works
+  (`ol.service-steps`, numbered by a CSS counter), who does the work,
+  questions, and the e-mail button again. The styles are the `.services` block
+  in `style.css`; no other page uses them.
+- The offers are five separate cards. The wide one (`.service-featured`) is a
+  single card with two connected steps (`.service-part`): the test
+  (`#app-test`) and fixing the bugs (`#fixes`), with a thin `.service-arrow`
+  between them that points right from 992px and down where the steps stack.
+  The other four (`.service-card`) are `#monthly-testing`, `#feature-design`,
+  `#website` and `#web-app`, two per row from 768px, equally high in a row.
+- Every card starts with a `.service-label` saying who it is for: a strip
+  across the top, deliberately unlike the pill-shaped buttons. A card with
+  several prices lists them as rows (`dl.service-options`, the option on the
+  left, the price on the right); nothing is hidden behind hover.
 - The only action is an e-mail: both `.service-contact` buttons are the same
   `mailto:` link with a prefilled subject and body (UTF-8 URL-encoded, `%0D%0A`
   between the lines), with the address as plain text next to it. There is no
   form, booking or payment.
 - Prices are in USD on the English page and in CZK on the Czech one, and each
-  page states them twice: in the text and in the JSON-LD `Service` offers.
-  Change both. The JSON-LD has the regular price of the app test, not the
-  introductory one, and no price for fixes, which are priced per report.
+  page states them twice: in the text and in the JSON-LD, which has six
+  `Service` entities, one for each `id` above. Change both. "From" / "od" is
+  `minPrice` there. The introductory price of the test is only in the text,
+  and fixes have no amount, as they are priced per report.
 - The two languages are written separately, not translated from each other.
 - HTML comments mark where the links to a sample report and to the League
   Analysis demo will go.
@@ -145,7 +155,7 @@ Production is Apache 2.4 behind an OpenResty proxy that terminates TLS.
 
 - Each page has its own canonical URL, hreflang links, meta description, Open
   Graph/X tags and JSON-LD (`WebSite` + `Person`, plus `ProfilePage` on the
-  About pages, `CollectionPage` on the Projects pages, and `WebPage` with four
+  About pages, `CollectionPage` on the Projects pages, and `WebPage` with six
   `Service` entities on the Services pages). The `WebSite` and `Person`
   entities are duplicated in all eight pages (Czech pages have a Czech
   `jobTitle`, `description` and school name), and `og:title`/`og:description`
