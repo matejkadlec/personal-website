@@ -5,6 +5,10 @@ AddType image/jpeg .jpg
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # matejkadlec.com is an alias of this hosting; keep the path
+    RewriteCond %{HTTP_HOST} ^(www\.)?matejkadlec\.com$ [NC]
+    RewriteRule ^(.*)$ https://matejkadlec.cz/$1 [L,R=301]
+
     # Canonical origin is https://matejkadlec.cz (no www, no plain HTTP)
     RewriteCond %{HTTP_HOST} ^www\.matejkadlec\.cz [NC]
     RewriteRule ^(.*)$ https://matejkadlec.cz/$1 [L,R=301]

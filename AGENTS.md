@@ -139,6 +139,8 @@ Production is Apache 2.4 behind an OpenResty proxy that terminates TLS.
 
 - `http://` and `www.` redirect to `https://matejkadlec.cz` (the HTTPS rule
   checks `REQUEST_SCHEME`, which Apache reports correctly behind the proxy).
+- `matejkadlec.com` and `www.matejkadlec.com` are aliases of the same hosting
+  and redirect to the same path on `https://matejkadlec.cz`.
 - `/index.html` -> `/`, `/page.html` -> `/page`, trailing slashes are dropped.
 - Extensionless top-level paths are served from the matching `.html` file
   (`/about-me`, `/projects`, `/services`, `/cs`, `/o-mne`, `/projekty`,
